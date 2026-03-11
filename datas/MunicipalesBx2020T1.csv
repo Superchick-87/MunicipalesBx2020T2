@@ -1,0 +1,148 @@
+depnum,dep,name,Code,Code1,Candidat1,Pourcentage1,Code2,Candidat2,Pourcentage2,Code3,Candidat3,Pourcentage3,AbsExp,LRExp,EEVExp,NPAExp,Pos Florian,Pos Hurmic,Pos Poutou
+33,Bordeaux,Menuts 1,1401,7682,Hurmic,65.44,7653,Poutou,19.57,7681,Florian,14.98,65.66,14.98,65.44,19.57,3,1,2
+33,Bordeaux,Menuts 2,1402,7682,Hurmic,58.95,7653,Poutou,24.47,7681,Florian,16.58,63.44,16.58,58.95,24.47,3,1,2
+33,Bordeaux,Menuts 3,1403,7682,Hurmic,57.18,7653,Poutou,26.92,7681,Florian,15.9,60.56,15.9,57.18,26.92,3,1,2
+33,Bordeaux,Menuts 4,1404,7682,Hurmic,62.8,7653,Poutou,25.12,7681,Florian,12.08,56,12.08,62.8,25.12,3,1,2
+33,Bordeaux,André Meunier 1,5101,7682,Hurmic,62.36,7653,Poutou,20.98,7681,Florian,16.67,65.4,16.67,62.36,20.98,3,1,2
+33,Bordeaux,André Meunier 5,5105,7682,Hurmic,65.25,7653,Poutou,20.57,7681,Florian,14.18,65.8,14.18,65.25,20.57,3,1,2
+33,Bordeaux,André Meunier 4,5104,7682,Hurmic,59.12,7100,Florian et Poutou,20.44,7100,Florian et Poutou,20.44,58.58,20.44,59.12,20.44,2,1,2
+33,Bordeaux,Athénée Municipal 1,1101,7681,Florian,55.97,7682,Hurmic,37.69,7653,Poutou,6.34,59.61,55.97,37.69,6.34,1,2,3
+33,Bordeaux,Jacques Prévert 1,1701,7681,Florian,46.19,7682,Hurmic,45.45,7653,Poutou,8.35,57.94,46.19,45.45,8.35,1,2,3
+33,Bordeaux,Jacques Prévert 2,1702,7681,Florian,47.6,7682,Hurmic,45.76,7653,Poutou,6.64,51.1,47.6,45.76,6.64,1,2,3
+33,Bordeaux,Hôtel de Ville 2,2102,7681,Florian,43.88,7682,Hurmic,42.52,7653,Poutou,13.61,66.34,43.88,42.52,13.61,1,2,3
+33,Bordeaux,Naujac 1,2201,7681,Florian,56.3,7682,Hurmic,37.28,7653,Poutou,6.42,61.06,56.3,37.28,6.42,1,2,3
+33,Bordeaux,Naujac 2,2202,7681,Florian,52.59,7682,Hurmic,41.75,7653,Poutou,5.66,56.56,52.59,41.75,5.66,1,2,3
+33,Bordeaux,Naujac 3,2203,7681,Florian,49.47,7682,Hurmic,46.05,7653,Poutou,4.47,60.65,49.47,46.05,4.47,1,2,3
+33,Bordeaux,Lagrange 1,2301,7681,Florian,62.22,7682,Hurmic,34.22,7653,Poutou,3.56,60.58,62.22,34.22,3.56,1,2,3
+33,Bordeaux,Lagrange 2,2302,7681,Florian,52.32,7682,Hurmic,41.5,7653,Poutou,6.18,57.21,52.32,41.5,6.18,1,2,3
+33,Bordeaux,Lagrange 3,2303,7681,Florian,55.9,7682,Hurmic,38.38,7653,Poutou,5.72,53.25,55.9,38.38,5.72,1,2,3
+33,Bordeaux,Albert Barraud 1,2401,7681,Florian,55.84,7682,Hurmic,39.83,7653,Poutou,4.33,55.92,55.84,39.83,4.33,1,2,3
+33,Bordeaux,Albert Barraud 2,2402,7681,Florian,51.7,7682,Hurmic,43.09,7653,Poutou,5.21,50.77,51.7,43.09,5.21,1,2,3
+33,Bordeaux,Albert Barraud 3,2403,7681,Florian,56.12,7682,Hurmic,38.53,7653,Poutou,5.35,54.76,56.12,38.53,5.35,1,2,3
+33,Bordeaux,Albert Barraud 4,2404,7681,Florian,59.4,7682,Hurmic,37.37,7653,Poutou,3.24,55.6,59.4,37.37,3.24,1,2,3
+33,Bordeaux,Albert Barraud 5,2405,7681,Florian,62.26,7682,Hurmic,34.33,7653,Poutou,3.41,54.53,62.26,34.33,3.41,1,2,3
+33,Bordeaux,Albert Barraud 6,2406,7681,Florian,60.51,7682,Hurmic,35.24,7653,Poutou,4.25,55.97,60.51,35.24,4.25,1,2,3
+33,Bordeaux,Saint Bruno 1,2501,7681,Florian,47.93,7682,Hurmic,43.09,7653,Poutou,8.99,61.92,47.93,43.09,8.99,1,2,3
+33,Bordeaux,Saint Bruno 4,2504,7681,Florian,56.71,7682,Hurmic,40.28,7653,Poutou,3,52.07,56.71,40.28,3,1,2,3
+33,Bordeaux,Loucheur 4,2704,7681,Florian,56.76,7682,Hurmic,37.59,7653,Poutou,5.65,56.75,56.76,37.59,5.65,1,2,3
+33,Bordeaux,Mably 1,2801,7681,Florian,60,7682,Hurmic,37.32,7653,Poutou,2.68,60.15,60,37.32,2.68,1,2,3
+33,Bordeaux,Mably 2,2802,7681,Florian,54.95,7682,Hurmic,40.93,7653,Poutou,4.12,62.56,54.95,40.93,4.12,1,2,3
+33,Bordeaux,Mably 3,2803,7681,Florian,55.41,7682,Hurmic,40.33,7653,Poutou,4.26,56.52,55.41,40.33,4.26,1,2,3
+33,Bordeaux,Saint Augustin Flornoy 1,3101,7681,Florian,49.29,7682,Hurmic,43.81,7653,Poutou,6.9,54.71,49.29,43.81,6.9,1,2,3
+33,Bordeaux,Saint Augustin Flornoy 3,3103,7681,Florian,49.26,7682,Hurmic,39.71,7653,Poutou,11.03,56.26,49.26,39.71,11.03,1,2,3
+33,Bordeaux,Paul Lapie 1,3201,7681,Florian,58.95,7682,Hurmic,34.72,7653,Poutou,6.33,58.33,58.95,34.72,6.33,1,2,3
+33,Bordeaux,Paul Lapie 2,3202,7681,Florian,66.13,7682,Hurmic,30.39,7653,Poutou,3.48,58.87,66.13,30.39,3.48,1,2,3
+33,Bordeaux,Paul Lapie 3,3203,7681,Florian,59.04,7682,Hurmic,36.82,7653,Poutou,4.14,60.1,59.04,36.82,4.14,1,2,3
+33,Bordeaux,Paul Lapie 4,3204,7681,Florian,56.39,7682,Hurmic,39.85,7653,Poutou,3.76,60.35,56.39,39.85,3.76,1,2,3
+33,Bordeaux,Jules Ferry 1,3301,7681,Florian,55.15,7682,Hurmic,38.67,7653,Poutou,6.18,59.2,55.15,38.67,6.18,1,2,3
+33,Bordeaux,Jules Ferry 2,3302,7681,Florian,63.04,7682,Hurmic,32.17,7653,Poutou,4.78,54.26,63.04,32.17,4.78,1,2,3
+33,Bordeaux,Jules Ferry 3,3303,7681,Florian,64.4,7682,Hurmic,31.2,7653,Poutou,4.4,50.2,64.4,31.2,4.4,1,2,3
+33,Bordeaux,Jules Ferry 4,3304,7681,Florian,52.76,7682,Hurmic,42.6,7653,Poutou,4.64,61.48,52.76,42.6,4.64,1,2,3
+33,Bordeaux,Paul Doumer 1,3401,7681,Florian,55.22,7682,Hurmic,41.04,7653,Poutou,3.73,69.1,55.22,41.04,3.73,1,2,3
+33,Bordeaux,Paul Doumer 2,3402,7681,Florian,70.35,7682,Hurmic,27.49,7653,Poutou,2.16,53.41,70.35,27.49,2.16,1,2,3
+33,Bordeaux,Paul Doumer 3,3403,7681,Florian,55.4,7682,Hurmic,40.05,7653,Poutou,4.56,58.31,55.4,40.05,4.56,1,2,3
+33,Bordeaux,Paul Doumer 4,3404,7681,Florian,68.34,7682,Hurmic,27.97,7653,Poutou,3.69,58.79,68.34,27.97,3.69,1,2,3
+33,Bordeaux,Paul Doumer 5,3405,7681,Florian,63.94,7682,Hurmic,29.57,7653,Poutou,6.49,60.26,63.94,29.57,6.49,1,2,3
+33,Bordeaux,Raymond Poincaré 1,3501,7681,Florian,50.62,7682,Hurmic,43.14,7653,Poutou,6.23,63.45,50.62,43.14,6.23,1,2,3
+33,Bordeaux,Raymond Poincaré 2,3502,7681,Florian,56.25,7682,Hurmic,34.9,7653,Poutou,8.85,63.19,56.25,34.9,8.85,1,2,3
+33,Bordeaux,Raymond Poincaré 3,3503,7681,Florian,47.63,7682,Hurmic,41.01,7653,Poutou,11.36,71.58,47.63,41.01,11.36,1,2,3
+33,Bordeaux,Raymond Poincaré 4,3504,7681,Florian,58.2,7682,Hurmic,35.06,7653,Poutou,6.74,59.08,58.2,35.06,6.74,1,2,3
+33,Bordeaux,Raymond Poincaré 5,3505,7681,Florian,62.26,7682,Hurmic,33.12,7653,Poutou,4.61,57.53,62.26,33.12,4.61,1,2,3
+33,Bordeaux,Stéhélin 1,3601,7681,Florian,58.35,7682,Hurmic,36.53,7653,Poutou,5.12,57.34,58.35,36.53,5.12,1,2,3
+33,Bordeaux,Stéhélin 2,3602,7681,Florian,66.19,7682,Hurmic,28.61,7653,Poutou,5.2,59.58,66.19,28.61,5.2,1,2,3
+33,Bordeaux,Stéhélin 3,3603,7681,Florian,57.03,7682,Hurmic,37.3,7653,Poutou,5.68,65.34,57.03,37.3,5.68,1,2,3
+33,Bordeaux,Stéhélin 4,3604,7681,Florian,67.65,7682,Hurmic,25.4,7653,Poutou,6.95,62.19,67.65,25.4,6.95,1,2,3
+33,Bordeaux,Stéhélin 5,3605,7681,Florian,55.1,7682,Hurmic,37.64,7653,Poutou,7.26,61.27,55.1,37.64,7.26,1,2,3
+33,Bordeaux,Jean Cocteau 1,3701,7681,Florian,72,7682,Hurmic,24.71,7653,Poutou,3.29,57.51,72,24.71,3.29,1,2,3
+33,Bordeaux,Jean Cocteau 2,3702,7681,Florian,68.78,7682,Hurmic,27.95,7653,Poutou,3.28,58.43,68.78,27.95,3.28,1,2,3
+33,Bordeaux,Jean Cocteau 3,3703,7681,Florian,66.25,7682,Hurmic,29.58,7653,Poutou,4.17,54.5,66.25,29.58,4.17,1,2,3
+33,Bordeaux,Jean Cocteau 4,3704,7681,Florian,66.88,7682,Hurmic,30.32,7653,Poutou,2.8,58.48,66.88,30.32,2.8,1,2,3
+33,Bordeaux,Point du jour 2,4402,7681,Florian,43.72,7682,Hurmic,38.69,7653,Poutou,17.59,76.76,43.72,38.69,17.59,1,2,3
+33,Bordeaux,Point du jour 3,4403,7681,Florian,46.92,7682,Hurmic,38.86,7653,Poutou,14.22,74.53,46.92,38.86,14.22,1,2,3
+33,Bordeaux,Les Aubiers 2,4502,7681,Florian,44.35,7682,Hurmic,41.74,7653,Poutou,13.91,85.92,44.35,41.74,13.91,1,2,3
+33,Bordeaux,Albert Schweitzer 1,4701,7681,Florian,42.66,7682,Hurmic,39.86,7653,Poutou,17.48,73.47,42.66,39.86,17.48,1,2,3
+33,Bordeaux,Albert Schweitzer 2,4702,7681,Florian,46.48,7682,Hurmic,35.55,7653,Poutou,17.97,77.59,46.48,35.55,17.97,1,2,3
+33,Bordeaux,Grand Parc 2,4802,7681,Florian,54.58,7682,Hurmic,35.29,7653,Poutou,10.13,69.83,54.58,35.29,10.13,1,2,3
+33,Bordeaux,Grand Parc 3,4803,7681,Florian,42.71,7682,Hurmic,41.32,7653,Poutou,15.97,71.66,42.71,41.32,15.97,1,2,3
+33,Bordeaux,Grand Parc 4,4804,7681,Florian,65.54,7682,Hurmic,30.6,7653,Poutou,3.86,60.56,65.54,30.6,3.86,1,2,3
+33,Bordeaux,Montgolfier 2,4902,7681,Florian,57.51,7682,Hurmic,38.03,7653,Poutou,4.46,60.66,57.51,38.03,4.46,1,2,3
+33,Bordeaux,Montgolfier 4,4904,7681,Florian,47.13,7682,Hurmic,45.01,7653,Poutou,7.86,56.18,47.13,45.01,7.86,1,2,3
+33,Bordeaux,Athénée Municipal 2,1102,7682,Hurmic,48.25,7681,Florian,44.76,7653,Poutou,6.99,58.81,44.76,48.25,6.99,2,1,3
+33,Bordeaux,Vieux Bordeaux 1,1201,7682,Hurmic,57.09,7681,Florian,29.41,7653,Poutou,13.49,66.44,29.41,57.09,13.49,2,1,3
+33,Bordeaux,Vieux Bordeaux 2,1202,7682,Hurmic,46.15,7681,Florian,39.32,7653,Poutou,14.53,63.98,39.32,46.15,14.53,2,1,3
+33,Bordeaux,Vieux Bordeaux 3,1203,7682,Hurmic,54.39,7681,Florian,32.75,7653,Poutou,12.87,64.27,32.75,54.39,12.87,2,1,3
+33,Bordeaux,Paul Bert 1,1301,7682,Hurmic,62.56,7681,Florian,24.12,7653,Poutou,13.32,63.72,24.12,62.56,13.32,2,1,3
+33,Bordeaux,Paul Bert 2,1302,7682,Hurmic,55.9,7681,Florian,31.74,7653,Poutou,12.36,64.11,31.74,55.9,12.36,2,1,3
+33,Bordeaux,Paul Bert 3,1303,7682,Hurmic,65.23,7681,Florian,21.83,7653,Poutou,12.94,63.33,21.83,65.23,12.94,2,1,3
+33,Bordeaux,Henri IV 1,1501,7682,Hurmic,58.75,7681,Florian,27.39,7653,Poutou,13.86,65.04,27.39,58.75,13.86,2,1,3
+33,Bordeaux,Henri IV 2,1502,7682,Hurmic,49.55,7681,Florian,37.54,7653,Poutou,12.91,60.05,37.54,49.55,12.91,2,1,3
+33,Bordeaux,Henri IV 3,1503,7682,Hurmic,52.23,7681,Florian,35.99,7653,Poutou,11.78,64.4,35.99,52.23,11.78,2,1,3
+33,Bordeaux,Henri IV 4,1504,7682,Hurmic,54.1,7681,Florian,36.17,7653,Poutou,9.73,62.82,36.17,54.1,9.73,2,1,3
+33,Bordeaux,Sablières-Deyries 1,1601,7682,Hurmic,53.57,7681,Florian,29.95,7653,Poutou,16.48,63.02,29.95,53.57,16.48,2,1,3
+33,Bordeaux,Sablières-Deyries 2,1602,7682,Hurmic,58.53,7681,Florian,28.08,7653,Poutou,13.39,56.64,28.08,58.53,13.39,2,1,3
+33,Bordeaux,Sablières-Deyries 3,1603,7682,Hurmic,55.78,7681,Florian,38.1,7653,Poutou,6.12,56.48,38.1,55.78,6.12,2,1,3
+33,Bordeaux,Sablières-Deyries 4,1604,7682,Hurmic,51.67,7681,Florian,34.94,7653,Poutou,13.39,53.58,34.94,51.67,13.39,2,1,3
+33,Bordeaux,Sablières-Deyries 5,1605,7682,Hurmic,48.4,7681,Florian,39.31,7653,Poutou,12.29,58.17,39.31,48.4,12.29,2,1,3
+33,Bordeaux,Amédée Larrieu 1,1801,7682,Hurmic,50.53,7681,Florian,37.95,7653,Poutou,11.51,59.98,37.95,50.53,11.51,2,1,3
+33,Bordeaux,Amédée Larrieu 2,1802,7682,Hurmic,54.7,7681,Florian,38.41,7653,Poutou,6.89,54.68,38.41,54.7,6.89,2,1,3
+33,Bordeaux,Hôtel de Ville 1,2101,7682,Hurmic,53.85,7681,Florian,39.42,7653,Poutou,6.73,65.79,39.42,53.85,6.73,2,1,3
+33,Bordeaux,Lagrange 4,2304,7682,Hurmic,46.14,7681,Florian,44.85,7653,Poutou,9.01,58.57,44.85,46.14,9.01,2,1,3
+33,Bordeaux,Saint Bruno 2,2502,7682,Hurmic,47.34,7681,Florian,44.04,7653,Poutou,8.62,55.41,44.04,47.34,8.62,2,1,3
+33,Bordeaux,Saint Bruno 3,2503,7682,Hurmic,49.09,7681,Florian,42.18,7653,Poutou,8.73,53.72,42.18,49.09,8.73,2,1,3
+33,Bordeaux,Alphonse Dupeux 1,2601,7682,Hurmic,50.21,7681,Florian,43.04,7653,Poutou,6.75,61.07,43.04,50.21,6.75,2,1,3
+33,Bordeaux,Alphonse Dupeux 2,2602,7682,Hurmic,50,7681,Florian,37.84,7653,Poutou,12.16,54.92,37.84,50,12.16,2,1,3
+33,Bordeaux,Alphonse Dupeux 3,2603,7682,Hurmic,49.22,7681,Florian,41.69,7653,Poutou,9.09,61.2,41.69,49.22,9.09,2,1,3
+33,Bordeaux,Loucheur 1,2701,7682,Hurmic,48.94,7681,Florian,42.55,7653,Poutou,8.51,59.33,42.55,48.94,8.51,2,1,3
+33,Bordeaux,Loucheur 2,2702,7682,Hurmic,48.08,7681,Florian,37.98,7653,Poutou,13.94,71.48,37.98,48.08,13.94,2,1,3
+33,Bordeaux,Loucheur 3,2703,7682,Hurmic,49.64,7681,Florian,37.68,7653,Poutou,12.68,69.52,37.68,49.64,12.68,2,1,3
+33,Bordeaux,Loucheur 5,2705,7682,Hurmic,50.22,7681,Florian,40,7653,Poutou,9.78,55.73,40,50.22,9.78,2,1,3
+33,Bordeaux,Saint Augustin Flornoy 2,3102,7682,Hurmic,51.54,7681,Florian,44.68,7653,Poutou,3.78,55.85,44.68,51.54,3.78,2,1,3
+33,Bordeaux,Saint Augustin Flornoy 4,3104,7682,Hurmic,46.6,7681,Florian,45.63,7653,Poutou,7.77,56.37,45.63,46.6,7.77,2,1,3
+33,Bordeaux,Stéhélin 6,3606,7682,Hurmic,46.63,7681,Florian,44.3,7653,Poutou,9.07,66.58,44.3,46.63,9.07,2,1,3
+33,Bordeaux,Balguerie Stuttenberg 1,4101,7682,Hurmic,48.52,7681,Florian,44.87,7653,Poutou,6.61,60.27,44.87,48.52,6.61,2,1,3
+33,Bordeaux,Balguerie Stuttenberg 2,4102,7682,Hurmic,50.56,7681,Florian,40.09,7653,Poutou,9.35,61.36,40.09,50.56,9.35,2,1,3
+33,Bordeaux,Balguerie Stuttenberg 3,4103,7682,Hurmic,46.98,7681,Florian,42.79,7653,Poutou,10.23,59.24,42.79,46.98,10.23,2,1,3
+33,Bordeaux,Balguerie Stuttenberg 4,4104,7682,Hurmic,51.34,7681,Florian,38.98,7653,Poutou,9.68,63.8,38.98,51.34,9.68,2,1,3
+33,Bordeaux,Dupaty 1,4201,7682,Hurmic,55.59,7681,Florian,33.24,7653,Poutou,11.17,68.6,33.24,55.59,11.17,2,1,3
+33,Bordeaux,Dupaty 2,4202,7682,Hurmic,47.3,7681,Florian,39.73,7653,Poutou,12.97,65.12,39.73,47.3,12.97,2,1,3
+33,Bordeaux,Dupaty 3,4203,7682,Hurmic,49.48,7681,Florian,40.33,7653,Poutou,10.19,63.69,40.33,49.48,10.19,2,1,3
+33,Bordeaux,Dupaty 4,4204,7682,Hurmic,54.18,7681,Florian,37.46,7653,Poutou,8.36,68.85,37.46,54.18,8.36,2,1,3
+33,Bordeaux,Achard 1,4301,7682,Hurmic,59.62,7681,Florian,30.62,7653,Poutou,9.76,61.12,30.62,59.62,9.76,2,1,3
+33,Bordeaux,Achard 2,4302,7682,Hurmic,49.88,7681,Florian,40.19,7653,Poutou,9.93,65.59,40.19,49.88,9.93,2,1,3
+33,Bordeaux,Achard 3,4303,7682,Hurmic,49.52,7681,Florian,37.62,7653,Poutou,12.86,66.31,37.62,49.52,12.86,2,1,3
+33,Bordeaux,Point du jour 1,4401,7682,Hurmic,45.33,7681,Florian,33.91,7653,Poutou,20.76,71.51,33.91,45.33,20.76,2,1,3
+33,Bordeaux,Les Aubiers 1,4501,7682,Hurmic,50.72,7681,Florian,42.09,7653,Poutou,7.19,71.91,42.09,50.72,7.19,2,1,3
+33,Bordeaux,Les Aubiers 3,4503,7682,Hurmic,45.18,7681,Florian,43.37,7653,Poutou,11.45,81.24,43.37,45.18,11.45,2,1,3
+33,Bordeaux,Sousa Mendes 1,4601,7682,Hurmic,48.26,7681,Florian,41.32,7653,Poutou,10.42,68.76,41.32,48.26,10.42,2,1,3
+33,Bordeaux,Sousa Mendes 2,4602,7682,Hurmic,46.35,7681,Florian,44.53,7653,Poutou,9.12,69,44.53,46.35,9.12,2,1,3
+33,Bordeaux,Sousa Mendes 3,4603,7682,Hurmic,48.64,7681,Florian,39.12,7653,Poutou,12.24,72.3,39.12,48.64,12.24,2,1,3
+33,Bordeaux,Albert Schweitzer 3,4703,7682,Hurmic,44.55,7681,Florian,33.66,7653,Poutou,21.78,80.39,33.66,44.55,21.78,2,1,3
+33,Bordeaux,Grand Parc 1,4801,7682,Hurmic,49.17,7681,Florian,42.08,7653,Poutou,8.75,54.82,42.08,49.17,8.75,2,1,3
+33,Bordeaux,Montgolfier 1,4901,7682,Hurmic,52.06,7681,Florian,40.72,7653,Poutou,7.22,62.62,40.72,52.06,7.22,2,1,3
+33,Bordeaux,Montgolfier 3,4903,7682,Hurmic,50.4,7681,Florian,42.63,7653,Poutou,6.97,64.95,42.63,50.4,6.97,2,1,3
+33,Bordeaux,André Meunier 2,5102,7682,Hurmic,58.66,7681,Florian,24.01,7653,Poutou,17.33,61.22,24.01,58.66,17.33,2,1,3
+33,Bordeaux,André Meunier 3,5103,7682,Hurmic,57.38,7681,Florian,22.62,7653,Poutou,20,67.77,22.62,57.38,20,2,1,3
+33,Bordeaux,Cazemajor 1,5201,7682,Hurmic,58.4,7681,Florian,24.8,7653,Poutou,16.8,59.79,24.8,58.4,16.8,2,1,3
+33,Bordeaux,Cazemajor 2,5202,7682,Hurmic,59.72,7681,Florian,27.94,7653,Poutou,12.35,56.59,27.94,59.72,12.35,2,1,3
+33,Bordeaux,Cazemajor 3,5203,7682,Hurmic,56.62,7681,Florian,31.16,7653,Poutou,12.22,56.19,31.16,56.62,12.22,2,1,3
+33,Bordeaux,Somme 1,5301,7682,Hurmic,48.62,7681,Florian,40.92,7653,Poutou,10.46,58.76,40.92,48.62,10.46,2,1,3
+33,Bordeaux,Somme 2,5302,7682,Hurmic,56.23,7681,Florian,38.2,7653,Poutou,5.57,53.42,38.2,56.23,5.57,2,1,3
+33,Bordeaux,Somme 3,5303,7682,Hurmic,57.73,7681,Florian,34.28,7653,Poutou,7.99,56.38,34.28,57.73,7.99,2,1,3
+33,Bordeaux,Somme 4,5304,7682,Hurmic,49.51,7681,Florian,40.15,7653,Poutou,10.34,59.28,40.15,49.51,10.34,2,1,3
+33,Bordeaux,Somme 5,5305,7682,Hurmic,62.56,7681,Florian,23.87,7653,Poutou,13.57,58.42,23.87,62.56,13.57,2,1,3
+33,Bordeaux,Francin 1,5401,7682,Hurmic,59.07,7681,Florian,25.27,7653,Poutou,15.66,64.89,25.27,59.07,15.66,2,1,3
+33,Bordeaux,Francin 2,5402,7682,Hurmic,64.58,7681,Florian,22.08,7653,Poutou,13.33,57.32,22.08,64.58,13.33,2,1,3
+33,Bordeaux,Francin 3,5403,7682,Hurmic,60.58,7681,Florian,24.84,7653,Poutou,14.58,51.54,24.84,60.58,14.58,2,1,3
+33,Bordeaux,Ferdinand Buisson 1,5501,7682,Hurmic,53.03,7681,Florian,33.84,7653,Poutou,13.13,77.48,33.84,53.03,13.13,2,1,3
+33,Bordeaux,Ferdinand Buisson 2,5502,7682,Hurmic,60.34,7681,Florian,25.52,7653,Poutou,14.14,67.69,25.52,60.34,14.14,2,1,3
+33,Bordeaux,Ferdinand Buisson 3,5503,7682,Hurmic,56.17,7681,Florian,27.66,7653,Poutou,16.17,73.21,27.66,56.17,16.17,2,1,3
+33,Bordeaux,Nuits 1,5601,7682,Hurmic,59.62,7681,Florian,30.35,7653,Poutou,10.03,66.31,30.35,59.62,10.03,2,1,3
+33,Bordeaux,Nuits 2,5602,7682,Hurmic,60.4,7681,Florian,29.57,7653,Poutou,10.03,61.47,29.57,60.4,10.03,2,1,3
+33,Bordeaux,Nuits 3,5603,7682,Hurmic,58.02,7681,Florian,29.68,7653,Poutou,12.3,67.97,29.68,58.02,12.3,2,1,3
+33,Bordeaux,Nuyens 1,5701,7682,Hurmic,59.11,7681,Florian,28.52,7653,Poutou,12.37,64.42,28.52,59.11,12.37,2,1,3
+33,Bordeaux,Nuyens 2,5702,7682,Hurmic,52.21,7681,Florian,43.92,7653,Poutou,3.87,58.48,43.92,52.21,3.87,2,1,3
+33,Bordeaux,Thiers 1,5801,7682,Hurmic,60.14,7681,Florian,29.84,7653,Poutou,10.02,57.95,29.84,60.14,10.02,2,1,3
+33,Bordeaux,Thiers 2,5802,7682,Hurmic,47.13,7681,Florian,39.65,7653,Poutou,13.22,54.31,39.65,47.13,13.22,2,1,3
+33,Bordeaux,Benauge 1,5901,7682,Hurmic,62.12,7681,Florian,26.68,7653,Poutou,11.2,57.83,26.68,62.12,11.2,2,1,3
+33,Bordeaux,Benauge 2,5902,7682,Hurmic,48.63,7681,Florian,36.3,7653,Poutou,15.07,68.94,36.3,48.63,15.07,2,1,3
+33,Bordeaux,Benauge 3,5903,7682,Hurmic,51.16,7681,Florian,34.5,7653,Poutou,14.34,74.16,34.5,51.16,14.34,2,1,3
